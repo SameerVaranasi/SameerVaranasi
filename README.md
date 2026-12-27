@@ -5,7 +5,7 @@
 
 **Building intelligent systems and practical software, one project at a time.**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5A00?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sameervaranasi.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5A00?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sameervaranasi.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-151515?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sameervaranasi/)
 [![Email](https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sameerr.varanasi@gmail.com)
 
