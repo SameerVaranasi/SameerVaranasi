@@ -1,7 +1,7 @@
 <div align="center">
 
-# Sameer Varanasi
-### AI/ML Engineer in the Making · Software Developer · Tech Builder
+# Hi 👋, I'm Sameer Varanasi
+![AI/ML Engineer · Software Developer · Tech Builder](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=AI%2FML+Engineer;Software+Developer;Tech+Builder)
 
 **Building intelligent systems and practical software, one project at a time.**
 
@@ -31,6 +31,7 @@ I enjoy training models, developing APIs, and turning experiments into working a
 | **[RepoPilot AI](https://github.com/SameerVaranasi/repopilotai2)** | GitHub repository onboarding assistant with neural file relevance ranking, beginner-friendly issue classification, and Gemini-assisted Q&A. Built as a solo hackathon prototype. | Python, PyTorch, scikit-learn, FastAPI, Gemini API |
 
 ## Technical Toolkit
+![Python, Java, PyTorch, scikit-learn, FastAPI, Git and GitHub](https://skillicons.dev/icons?i=python,java,pytorch,sklearn,fastapi,git,github)
 
 | Area | Technologies |
 | --- | --- |
@@ -46,6 +47,9 @@ I enjoy training models, developing APIs, and turning experiments into working a
 - Participated in **3 hackathons**
 - Solved **138 LeetCode problems**
 - **Google Cloud credential:** [Engineer AI Agents with Agent Development Kit (ADK)](https://www.credly.com/badges/f34adbe1-c83d-496a-af83-37c2a6865bbd/linked_in_profile)
+
+## GitHub Activity
+![GitHub contribution streak](https://streak-stats.demolab.com?user=SameerVaranasi&theme=github-dark-blue)
 
 ## Let's Connect
 
